@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Jelajahi berbagai koleksi pakaian pria, wanita, dan aksesori dari WID'S FASHION.">
+
+    <meta name="theme-color" content="#050509">
+
+    <title>Katalog Produk | WID's FASHION</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <!-- Logo Toko -->
+            <a href="index.html" class="logo">
+                <img
+                src="assets/images/logo-wids-fashion.png"
+                class="navbar-logo"
+                alt="Logo WID's FASHION">
+            </a>
+
+            <ul class="nav-menu">
+
+                <li>
+                    <a href="index.html">
+                        Beranda
+                    </a>
+                </li>
+
+                <li>
+                    <a href="produk.html" class="active">
+                        Produk
+                    </a>
+                </li>
+
+                <li>
+                    <a href="pesanan.html">
+                        Pesanan Saya
+                    </a>
+                </li>
+
+                <li>
+                    <a href="riwayat-pesanan.html">
+                        Riwayat Pesanan
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <a href="keranjang.html" class="cart-link">
+
+                    <span>Keranjang</span>
+
+                    <span id="cart-count">0</span>
+
+                </a>
+
+                <a href="produk.html" class="nav-button">
+                    Belanja Sekarang
+                </a>
+                <button
+                type="button"
+                class="theme-toggle"
+                id="theme-toggle"
+                aria-label="Ganti tema"
+                title="Ganti tema"
+                >
+                <span id="theme-icon">☀️</span>
+            </button>
+            <div id="auth-nav-area" class="auth-nav-area"></div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= KONTEN UTAMA ================= -->
+
+    <main>
+
+        <!-- JUDUL KATALOG -->
+
+        <section class="catalog-hero container">
+
+            <div class="catalog-heading">
+
+                <span class="hero-label">
+                    KOLEKSI WID's FASHION
+                </span>
+
+                <h1>
+                    Temukan Gaya
+                    <span>Terbaik Anda.</span>
+                </h1>
+
+                <p>
+                    Jelajahi berbagai pilihan fashion modern
+                    dengan desain menarik untuk melengkapi
+                    penampilan dan karakter Anda.
+                </p>
+
+            </div>
+            
+            <div class="catalog-logo-showcase">
+
+                <div class="catalog-logo-circle">
+
+                    <img 
+                    src="assets/images/logo-wids-fashion.png"
+                    alt="Logo WID'S FASHION">
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- KATEGORI PILIHAN -->
+
+        <section class="catalog-categories container" id="kategori">
+
+            <div class="category-heading">
+
+                <h2>Jelajahi Kategori</h2>
+
+                <p>
+                    Pilih kategori sesuai kebutuhan Anda.
+                </p>
+
+            </div>
+
+            <div class="category-filter">
+
+                <button
+                    type="button"
+                    class="category-btn active"
+                    data-category="semua">
+
+                    Semua Produk
+
+                </button>
+
+                <button
+                    type="button"
+                    class="category-btn"
+                    data-category="pria">
+
+                    Fashion Pria
+
+                </button>
+
+                <button
+                    type="button"
+                    class="category-btn"
+                    data-category="wanita">
+
+                    Fashion Wanita
+
+                </button>
+
+                <button
+                    type="button"
+                    class="category-btn"
+                    data-category="aksesoris">
+
+                    Aksesori
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- AREA KATALOG -->
+
+        <section class="catalog-section container">
+
+            <!-- PENCARIAN DAN PENGURUTAN -->
+
+            <div class="catalog-toolbar">
+
+                <div class="search-box">
+
+                    <label for="product-search">
+                        Cari Produk
+                    </label>
+
+                    <input
+                        type="search"
+                        id="product-search"
+                        placeholder="Masukkan nama produk..."
+                    >
+
+                </div>
+
+
+                <div class="sort-box">
+
+                    <label for="sort-filter">
+                        Urutkan Produk
+                    </label>
+
+                    <select id="sort-filter">
+
+                        <option value="default">
+                            Urutan Default
+                        </option>
+
+                        <option value="price-low">
+                            Harga Termurah
+                        </option>
+
+                        <option value="price-high">
+                            Harga Termahal
+                        </option>
+
+                        <option value="name">
+                            Nama Produk
+                        </option>
+
+                        <option value="newest">
+                            Produk Terbaru
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMASI JUMLAH PRODUK -->
+
+            <div class="catalog-info">
+
+                <h2>Seluruh Koleksi</h2>
+
+                <p>
+                    Menampilkan
+                    <span id="product-count">0</span>
+                    produk
+                </p>
+
+            </div>
+
+
+            <!-- DAFTAR PRODUK -->
+
+            <div class="product-grid" id="product-grid">
+
+                <!-- Produk dimuat menggunakan JavaScript -->
+
+            </div>
+
+
+            <!-- PESAN JIKA PRODUK TIDAK DITEMUKAN -->
+
+            <div class="empty-state" id="empty-state" hidden>
+
+                <h3>Produk Tidak Ditemukan</h3>
+
+                <p>
+                    Maaf, produk yang Anda cari belum tersedia.
+                    Silakan gunakan kata kunci atau kategori lain.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROMOSI -->
+
+        <section class="catalog-promotion container">
+
+            <div class="promotion-content">
+
+                <span>WID's FASHION SPECIAL COLLECTION</span>
+
+                <h2>
+                    Temukan Penampilan
+                    yang Mencerminkan Diri Anda.
+                </h2>
+
+                <p>
+                    Pilih koleksi favorit dan ciptakan
+                    penampilan terbaik setiap hari.
+                </p>
+
+                <a href="#product-grid" class="btn-primary">
+                    Lihat Koleksi
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    WID's<span>FASHION.</span>
+                </a>
+
+                <p>
+                    Dress Better. Look Greater.
+                    Temukan gaya terbaik Anda bersama
+                    WID's FASHION.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Navigasi</h3>
+
+                <a href="index.html">Beranda</a>
+
+                <a href="produk.html">Katalog Produk</a>
+
+                <a href="keranjang.html">Keranjang Belanja</a>
+
+                <a href="pesanan.html">Pesanan Saya</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Informasi Toko</h3>
+
+                <p>WID's FASHION</p>
+
+                <p>Toko Fashion Online</p>
+
+                <p>Temukan Gaya Terbaik Anda</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 WID's FASHION.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/produk.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+
+</body>
+
+</html>

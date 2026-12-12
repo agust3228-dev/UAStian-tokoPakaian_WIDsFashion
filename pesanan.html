@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Selesaikan pesanan pakaian Anda di WID'S FASHION.">
+    <title>Checkout | WID's FASHION</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <img
+                src="assets/images/logo-wids-fashion.png"
+                class="navbar-logo"
+                alt="Logo WID's FASHION">
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">
+                    Beranda
+                    </a>
+                </li>
+
+                <li><a href="produk.html">
+                    Produk
+                    </a>
+                </li>
+                
+                <li>
+                    <a href="pesanan.html" class="active">
+                    Pesanan Saya
+                    </a>
+                </li>
+
+                <li>
+                <a href="riwayat-pesanan.html">
+                    Riwayat Pesanan
+                    </a>
+                </li> 
+            </ul>
+             <div class="nav-actions">
+
+                <a href="keranjang.html" class="cart-link active">
+                    <span>Keranjang</span>
+                    <span id="cart-count">0</span>
+                </a>
+
+                <a href="produk.html" class="nav-button">
+                    Belanja Sekarang
+                </a>
+                <button
+                type="button"
+                class="theme-toggle"
+                id="theme-toggle"
+                aria-label="Ganti tema"
+                title="Ganti tema"
+                >
+                <span id="theme-icon">☀️</span>
+            </button>
+
+            <div id="auth-nav-area" class="auth-nav-area"></div>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- JUDUL HALAMAN -->
+    <main>
+        <!-- CHECKOUT -->
+        <section class="checkout-section container" id="checkout-section">
+
+            <div class="checkout-layout">
+
+                <!-- FORM DATA PELANGGAN -->
+                <div class="checkout-form-container">
+
+                    <h2>Informasi Pelanggan</h2>
+                    <p>Masukkan informasi yang benar untuk keperluan pengiriman.</p>
+
+                    <form id="order-form">
+
+                        <div class="form-group">
+                            <label for="customer-name">Nama Lengkap</label>
+                            <input
+                                type="text"
+                                id="customer-name"
+                                name="customerName"
+                                placeholder="Masukkan nama lengkap"
+                                minlength="3"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-phone">Nomor HP</label>
+                            <input
+                                type="tel"
+                                id="customer-phone"
+                                name="customerPhone"
+                                placeholder="Contoh: 081234567890"
+                                pattern="[0-9]{10,15}"
+                                title="Masukkan nomor HP 10 sampai 15 digit."
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-email">Email</label>
+                            <input
+                                type="email"
+                                id="customer-email"
+                                name="customerEmail"
+                                placeholder="nama@email.com"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-address">Alamat Lengkap</label>
+                            <textarea
+                                id="customer-address"
+                                name="customerAddress"
+                                rows="4"
+                                placeholder="Masukkan alamat lengkap pengiriman"
+                                minlength="10"
+                                required
+                            ></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="payment-method">Metode Pembayaran</label>
+                            <select
+                                id="payment-method"
+                                name="paymentMethod"
+                                required
+                            >
+                                <option value="">Pilih metode pembayaran</option>
+                                <option value="Transfer Bank">Transfer Bank</option>
+                                <option value="COD">Bayar di Tempat (COD)</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="checkout-submit-btn">
+                            Buat Pesanan
+                        </button>
+
+                    </form>
+
+                </div>
+                
+
+
+                <!-- RINGKASAN PESANAN -->
+                <aside class="checkout-summary">
+
+                    <h2>Ringkasan Pesanan</h2>
+
+                    <div id="order-summary">
+                        <!-- Produk ditampilkan melalui JavaScript -->
+                    </div>
+
+                    <div class="checkout-total">
+                        <span>Total Pembayaran</span>
+                        <strong id="order-total">Rp0</strong>
+                    </div>
+
+                    <a href="keranjang.html" class="back-to-cart">
+                        Kembali ke Keranjang
+                    </a>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- KERANJANG KOSONG -->
+        <section id="checkout-empty" class="checkout-empty" hidden>
+
+            <h2>Keranjang Anda Kosong</h2>
+            <p>Silakan pilih produk terlebih dahulu sebelum membuat pesanan.</p>
+
+            <a href="produk.html" class="checkout-submit-btn">
+                Lihat Produk
+            </a>
+
+        </section>
+
+
+        <!-- PESANAN BERHASIL -->
+        <section id="order-success" class="order-success" hidden>
+
+            <div class="success-icon">✓</div>
+
+            <h2>Pesanan Berhasil Dibuat!</h2>
+
+            <p>Terima kasih telah berbelanja di WID'S FASHION.</p>
+
+            <div class="success-order-info">
+                <span>Nomor Pesanan</span>
+                <strong id="success-order-id">-</strong>
+            </div>
+
+            <div class="success-order-info">
+                <span>Total Pembayaran</span>
+                <strong id="success-order-total">Rp0</strong>
+            </div>
+
+            <a href="produk.html" class="checkout-submit-btn">
+                Kembali Belanja
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content container">
+
+            <div class="footer-brand">
+                <h3>WID's FASHION</h3>
+                <p>DRESS BETTER • LOOK GREATER.</p>
+            </div>
+
+            <p class="footer-bottom">
+                &copy; 2026 WID's FASHION.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/pesanan.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registrasi | WID'S FASHION</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="auth-page">
+
+        <section class="auth-container">
+
+            <!-- BRAND -->
+            <div class="auth-brand">
+                <a href="index.html" class="auth-brand-name">
+                    WID'S <span>FASHION</span>
+                </a>
+
+                <p>
+                    Temukan gaya terbaik dan jadilah bagian dari kami.
+                </p>
+            </div>
+
+            <!-- KARTU REGISTRASI -->
+            <div class="auth-card">
+
+                <div class="auth-heading">
+                    <h1>Buat Akun Baru</h1>
+                    <p>
+                        Daftarkan diri Anda untuk menikmati pengalaman
+                        berbelanja di WID'S FASHION.
+                    </p>
+                </div>
+
+                <!-- FORM REGISTRASI -->
+                <form id="register-form">
+
+                    <div class="auth-form-group">
+                        <label for="register-name">Nama Lengkap</label>
+
+                        <input
+                            type="text"
+                            id="register-name"
+                            placeholder="Masukkan nama lengkap"
+                            autocomplete="name"
+                            minlength="3"
+                            required
+                        >
+                    </div>
+
+                    <div class="auth-form-group">
+                        <label for="register-email">Alamat Email</label>
+
+                        <input
+                            type="email"
+                            id="register-email"
+                            placeholder="contoh@email.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="auth-form-group">
+                        <label for="register-password">Kata Sandi</label>
+
+                        <input
+                            type="password"
+                            id="register-password"
+                            placeholder="Minimal 8 karakter"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                    </div>
+
+                    <div class="auth-form-group">
+                        <label for="register-confirm-password">
+                            Konfirmasi Kata Sandi
+                        </label>
+
+                        <input
+                            type="password"
+                            id="register-confirm-password"
+                            placeholder="Masukkan ulang kata sandi"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                    </div>
+
+                    <!-- PERSETUJUAN -->
+                    <div class="auth-register-agreement">
+                        <label>
+                            <input
+                                type="checkbox"
+                                id="register-agreement"
+                                required
+                            >
+
+                            <span>
+                                Saya menyetujui ketentuan penggunaan
+                                WID'S FASHION.
+                            </span>
+                        </label>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="auth-submit-btn"
+                    >
+                        Daftar Sekarang
+                    </button>
+
+                </form>
+
+                <div class="auth-divider">
+                    <span>Sudah memiliki akun?</span>
+                </div>
+
+                <div class="auth-switch">
+                    Silakan
+                    <a href="login.html">Masuk ke Akun</a>
+                </div>
+
+            </div>
+
+            <a href="index.html" class="auth-back-link">
+                &larr; Kembali ke Beranda
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/auth.js"></script>
+    <script src="js/registrasi.js"></script>
+
+</body>
+</html>
